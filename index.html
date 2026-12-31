@@ -1824,7 +1824,7 @@ function drawIncome() {
   const keys = Object.keys(mo).sort(), multiYear = keys.length && keys[0].slice(0, 4) !== keys[keys.length - 1].slice(0, 4);
   const mName = (m) => fmt(m + '-01', multiYear ? { month: 'short', year: 'numeric' } : { month: 'long' }) + (m === iso(TODAY).slice(0, 7) ? ' (so far)' : '');
   const t = $('inc-table'); t.textContent = '';
-  const hd = el('thead'); const hr = el('tr'); ['Month', 'Client', 'Courses', 'Affiliate', 'Total'].forEach((x, i) => hr.append(el('th', i ? 'a' : null, x))); hd.append(hr); t.append(hd);
+  const hd = el('thead'); const hr = el('tr'); ['Month', 'Client', 'Products', 'Affiliate', 'Total'].forEach((x, i) => hr.append(el('th', i ? 'a' : null, x))); hd.append(hr); t.append(hd);
   const tb = el('tbody');
   if (!keys.length) { const tr = el('tr'); const td = el('td', null, 'Nothing collected in this range.'); td.colSpan = 5; tr.append(td); tb.append(tr); }
   keys.reverse().forEach(m => { const r = mo[m]; const tr = el('tr'); tr.append(el('td', null, mName(m)), el('td', 'a', usd(r.c)), el('td', 'a', usd(r.k)), el('td', 'a', usd(r.a)), el('td', 'a', usd(r.c + r.k + r.a))); tb.append(tr); });
