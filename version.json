@@ -1,0 +1,39 @@
+{
+ "version": "0.1.1",
+ "minPlugin": "0.1.1",
+ "notes": [
+  "First release."
+ ],
+ "files": [
+  "brief-format.md",
+  "build_biz.py",
+  "fonts/dm-mono-latin-400-italic.woff2",
+  "fonts/dm-mono-latin-400-normal.woff2",
+  "fonts/dm-mono-latin-500-normal.woff2",
+  "fonts/figtree-latin-400-normal.woff2",
+  "fonts/figtree-latin-500-normal.woff2",
+  "fonts/figtree-latin-600-normal.woff2",
+  "fonts/figtree-latin-700-normal.woff2",
+  "fonts/figtree-latin-800-normal.woff2",
+  "fonts/instrument-sans-latin-400-normal.woff2",
+  "fonts/instrument-sans-latin-500-normal.woff2",
+  "fonts/instrument-sans-latin-600-normal.woff2",
+  "fonts/instrument-sans-latin-700-normal.woff2",
+  "fonts/momo-signature-latin-400-normal.woff2",
+  "fonts/outfit-latin-400-normal.woff2",
+  "fonts/outfit-latin-500-normal.woff2",
+  "fonts/outfit-latin-600-normal.woff2",
+  "fonts/outfit-latin-700-normal.woff2",
+  "fonts/ranchers-latin-400-normal.woff2",
+  "fonts/silkscreen-latin-400-normal.woff2",
+  "fonts/source-serif-4-latin-300-italic.woff2",
+  "fonts/source-serif-4-latin-300-normal.woff2",
+  "fonts/source-serif-4-latin-400-italic.woff2",
+  "fonts/source-serif-4-latin-400-normal.woff2",
+  "fonts/source-serif-4-latin-600-normal.woff2",
+  "index.html",
+  "refresh-task.md",
+  "themes.css"
+ ],
+ "capabilities": []
+}
